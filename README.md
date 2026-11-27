@@ -36,7 +36,7 @@ This repository is intended to organize practical labs, project documentation, a
 
 | Area | Topics |
 |---|---|
-| Digital Forensics | Disk imaging, evidence integrity, memory and network forensic exercises |
+| Digital Forensics | Disk imaging, file-system analysis, and file-integrity hashing |
 | Penetration Testing | Network scanning and authorized web application security testing |
 | Security Research | Digital evidence handling and cybersecurity research |
 
