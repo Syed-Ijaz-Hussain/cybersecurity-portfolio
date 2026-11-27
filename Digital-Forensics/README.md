@@ -1,113 +1,36 @@
-# Digital Forensics
+# Digital Forensics Labs
 
-## Overview
+This directory contains practical exercises completed as part of my BS Cyber Security learning. Each lab is documented with its objective, evidence or sample data, procedure, commands, and verification results where those materials are available.
 
-Digital Forensics is the process of collecting, preserving, analyzing, and presenting digital evidence from computers, networks, and other digital devices. It is widely used in cybercrime investigations, incident response, and legal proceedings.
+> **Important:** These are controlled learning exercises using sample data. They are not descriptions of a real criminal investigation, and they do not establish forensic readiness for court use.
 
-This section of the repository contains practical labs and investigations related to **digital evidence acquisition and analysis**.
+## Lab catalogue
 
----
+| Lab | Topic | Current materials |
+|---|---|---|
+| [Lab 01 — File Imaging and Hash Verification](./Lab-01-Disk-Imaging-using-dd/README.md) | Create a byte-for-byte copy of a sample evidence file with `dd`, then compare MD5 and SHA-256 hashes. | Sample file, image copy, hash records, report PDF |
+| [Lab 02 — File System Analysis with The Sleuth Kit](./Lab-02-File%20System%20Analysis%20using%20The%20Sleuth%20Kit/README.md) | File-system examination using The Sleuth Kit. | Lab documentation is not yet complete; dataset and verified commands/results need to be added. |
+| [Lab 03 — File Integrity Hashing](./Lab-03-File-Integrity-Hashing/README.md) | Demonstrate how file modification changes cryptographic hashes. | Sample evidence, original/modified hash records, screenshots, report PDF |
 
-## Objectives
+## Reproducibility standard
 
-* Understand the principles of digital forensics
-* Learn how to collect and preserve digital evidence
-* Perform forensic imaging of storage devices
-* Analyze memory and network data
-* Document forensic findings in a professional manner
+Each completed lab should record:
 
----
+1. **Environment:** operating system, tool name, and tool version.
+2. **Evidence:** source filename, file size, and SHA-256 hash.
+3. **Procedure:** commands in the order they were executed.
+4. **Results:** actual command output and interpretation.
+5. **Integrity:** hashes before and after any operation that could affect evidence.
+6. **Limitations:** what the exercise demonstrates and what it does not demonstrate.
 
-## Labs Included
+## Safety and evidence handling
 
-### 1. Disk Imaging Lab
-
-This lab demonstrates how to create a forensic image of a storage device.
-
-**Topics Covered**
-
-* Disk imaging using the `dd` tool
-* Evidence integrity verification using hashing
-* Converting raw images to forensic formats
-
-**Tools Used**
-
-* Kali Linux
-* dd command
-* SHA256 hashing
-* EWF tools
-
----
-
-### 2. Memory Forensics
-
-This lab focuses on analyzing volatile memory (RAM) to detect suspicious activities.
-
-**Topics Covered**
-
-* Extracting running processes
-* Detecting hidden malware
-* Investigating memory artifacts
-
-**Tools Used**
-
-* Volatility Framework
-* Memory dump analysis
-
----
-
-### 3. Network Forensics
-
-This lab focuses on analyzing network traffic to detect malicious activities.
-
-**Topics Covered**
-
-* Packet capture analysis
-* Suspicious traffic investigation
-* Data extraction from network packets
-
-**Tools Used**
-
-* Wireshark
-* Network packet analysis
-
----
-
-## Digital Forensics Process
-
-1. Identification of digital evidence
-2. Evidence preservation
-3. Data acquisition (forensic imaging)
-4. Analysis and investigation
-5. Documentation and reporting
-
----
-
-## Importance of Digital Forensics
-
-Digital forensics helps in:
-
-* Cybercrime investigation
-* Incident response
-* Data breach analysis
-* Legal evidence collection
-* Identifying attackers and attack methods
-
----
-
-## Learning Outcome
-
-After completing these labs, the student will be able to:
-
-* Acquire digital evidence properly
-* Maintain evidence integrity
-* Perform forensic analysis using professional tools
-* Document investigations professionally
-
----
+- Use only the supplied sample data or evidence you are authorized to examine.
+- Never run experiments on an original device or original evidence.
+- Keep an untouched source copy and perform exercises on a working copy.
+- Do not publish private, personal, or case-sensitive evidence.
 
 ## Author
 
-Syed Ijaz Hussain
-BS Cyber Security
-Riphah International University
+Syed Ijaz Hussain  
+BS Cyber Security — Riphah International University, Lahore
