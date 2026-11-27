@@ -1,185 +1,66 @@
-# cybersecurity-portfolio
-
 # Cybersecurity Portfolio
 
-## 👨‍💻 Student Information
+<p align="center">
+  <strong>Syed Ijaz Hussain</strong><br>
+  Cybersecurity Student | Digital Forensics | DFIR | Cybercrime Investigation
+</p>
 
-**Name:** Syed Ijaz Hussain
-**Program:** BS Cyber Security
-**University:** Riphah International University, Lahore
-**Interest Areas:**
+<p align="center">
+  <a href="https://github.com/Syed-Ijaz-Hussain"><img src="https://img.shields.io/badge/GitHub-Syed--Ijaz--Hussain-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+  <img src="https://img.shields.io/badge/Focus-Digital%20Forensics-176B87?style=for-the-badge" alt="Digital Forensics">
+  <img src="https://img.shields.io/badge/Focus-DFIR-287A55?style=for-the-badge" alt="DFIR">
+</p>
 
-* Digital Forensics
-* Threat Intelligence
-* Cyber Crime Investigation
-* Penetration Testing
+## About
 
----
+I am a Cybersecurity student at Riphah International University, Lahore, interested in digital forensics, cybercrime investigation, and security research.
 
-# 🎯 Portfolio Objective
+My work focuses on developing practical cybersecurity projects, investigating digital evidence, and exploring how AI can support security analysis.
 
-This repository contains my practical cybersecurity labs, research work, and projects completed during my **BS Cyber Security program**.
+## Areas of Interest
 
-The goal of this portfolio is to demonstrate hands-on skills in:
+- Digital Forensics & Incident Response (DFIR)
+- Cyber Crime Investigation
+- Digital Evidence Integrity & Chain of Custody
+- AI-Assisted Security Analysis
 
-* Digital Forensics Investigation
-* Network Security Analysis
-* Penetration Testing
-* Malware Analysis
-* Security Research
+## Current Work
 
----
+- **EVIDRA AI** — an offline-first digital forensics investigation assistant.
+- Cybersecurity research and practical security projects.
+- Digital evidence handling and forensic investigation workflows.
 
-# 📂 Repository Structure
+## Portfolio Contents
 
-```
-cybersecurity-portfolio
-│
-├── README.md
-│
-├── Digital-Forensics
-│   ├── Disk-Imaging-Lab
-│   ├── Memory-Forensics
-│   └── Network-Forensics
-│
-├── Penetration-Testing
-│   ├── Nmap-Scanning-Lab
-│   ├── Metasploit-Lab
-│   └── Web-Application-Security
-│
-├── Malware-Analysis
-│   ├── Static-Analysis
-│   └── Dynamic-Analysis
-│
-└── Research-Papers
-    └── Digital-Forensics-Research.pdf
-```
+This repository is intended to organize practical labs, project documentation, and research-related work completed during my BS Cyber Security studies.
 
----
+| Area | Topics |
+|---|---|
+| Digital Forensics | Disk imaging, evidence integrity, memory and network forensic exercises |
+| Penetration Testing | Network scanning and authorized web application security testing |
+| Security Research | Digital evidence handling and cybersecurity research |
 
-# 🔎 Digital Forensics
+> Repository contents and documentation should be treated as the source of truth for completed exercises. Planned work is not presented as completed work.
 
-This section includes practical labs related to digital evidence collection and analysis.
+## Tools & Technologies
 
-### Disk Imaging Lab
+Tools used across my learning and project work include:
 
-* Creating forensic disk images
-* Using **dd tool**
-* Evidence hashing and verification
+- **Forensics:** Autopsy, FTK Imager, Registry Explorer, Timeline Explorer
+- **Network Security:** Wireshark, Nmap
+- **Platforms:** Windows, Linux, Kali Linux
+- **Development:** Python, Git, GitHub
 
-### Memory Forensics
+## Academic & Research Interests
 
-* Investigating RAM artifacts
-* Extracting running processes
-* Malware detection in memory
+I am interested in digital evidence integrity, chain of custody, cybercrime investigation, and the use of AI in cybersecurity workflows.
 
-### Network Forensics
+## Contact
 
-* Packet analysis
-* Suspicious traffic detection
-* Incident investigation
-
-Tools Used:
-
-* Kali Linux
-* Autopsy
-* Volatility
-* Wireshark
+- **GitHub:** [Syed-Ijaz-Hussain](https://github.com/Syed-Ijaz-Hussain)
 
 ---
 
-# 🛡 Penetration Testing
-
-This section demonstrates vulnerability assessment and ethical hacking techniques.
-
-### Nmap Scanning Lab
-
-* Host discovery
-* Port scanning
-* Service detection
-
-### Metasploit Lab
-
-* Exploit testing
-* Payload execution
-* Post exploitation
-
-### Web Application Security
-
-* SQL Injection testing
-* Cross Site Scripting (XSS)
-* Authentication testing
-
-Tools Used:
-
-* Kali Linux
-* Nmap
-* Metasploit Framework
-* Burp Suite
-
----
-
-# 🦠 Malware Analysis
-
-This section focuses on analyzing malicious software.
-
-### Static Analysis
-
-* File hashing
-* String analysis
-* Binary inspection
-
-### Dynamic Analysis
-
-* Sandbox execution
-* Behavior monitoring
-* Process analysis
-
-Tools Used:
-
-* VirusTotal
-* Process Monitor
-* Sandbox environments
-
----
-
-# 📑 Research Papers
-
-This section contains my academic research work in cybersecurity.
-
-Current Research:
-
-**Digital Forensics Research**
-
-Topics include:
-
-* Digital evidence acquisition
-* Cybercrime investigation techniques
-* Forensic imaging and integrity verification
-
----
-
-# 🧰 Technologies & Tools
-
-* Linux / Kali Linux
-* Python
-* Nmap
-* Metasploit
-* Wireshark
-* Autopsy
-* Volatility
-* Git & GitHub
-
----
-
-# 🎓 Career Goal
-
-My goal is to pursue **MS in Digital Forensics, Threat Intelligence, or Cyber Crime Investigation** and contribute to cybersecurity research and cybercrime investigation.
-
----
-
-# 📬 Contact
-
-If you are interested in collaboration, research, or cybersecurity discussions, feel free to connect.
-
-GitHub: https://github.com/yourusername
+<p align="center">
+  <sub>Learning through practical implementation, research, and clear technical documentation.</sub>
+</p>
