@@ -1,0 +1,16 @@
+# Exclude forensic evidence images and acquisition logs containing device serial numbers
+Evidence-Images/
+*.E01
+*.E02
+*.E03
+*.E04
+*.E05
+*.E06
+*.E01.txt
+
+# Exclude working draft documents
+*.docx
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
