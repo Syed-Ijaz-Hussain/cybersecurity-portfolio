@@ -1,36 +1,23 @@
-# Digital Forensics Labs
+# Digital Forensics Portfolio
 
-This directory contains practical exercises completed as part of my BS Cyber Security learning. Each lab is documented with its objective, evidence or sample data, procedure, commands, and verification results where those materials are available.
+This section contains practical digital forensics projects and exercises. Each folder documents a distinct technique or tool. Project status is stated honestly; planned or incomplete work is not presented as completed.
 
-> **Important:** These are controlled learning exercises using sample data. They are not descriptions of a real criminal investigation, and they do not establish forensic readiness for court use.
+## Projects
 
-## Lab catalogue
-
-| Lab | Topic | Current materials |
+| Project | Focus | Status |
 |---|---|---|
-| [Lab 01 — File Imaging and Hash Verification](./Lab-01-Disk-Imaging-using-dd/README.md) | Create a byte-for-byte copy of a sample evidence file with `dd`, then compare MD5 and SHA-256 hashes. | Sample file, image copy, hash records, report PDF |
-| [Lab 02 — File System Analysis with The Sleuth Kit](./Lab-02-File%20System%20Analysis%20using%20The%20Sleuth%20Kit/README.md) | File-system examination using The Sleuth Kit. | Lab documentation is not yet complete; dataset and verified commands/results need to be added. |
-| [Lab 03 — File Integrity Hashing](./Lab-03-File-Integrity-Hashing/README.md) | Demonstrate how file modification changes cryptographic hashes. | Sample evidence, original/modified hash records, screenshots, report PDF |
+| [USB Forensic Acquisition](./USB-Forensic-Acquisition/README.md) | Physical USB acquisition with FTK Imager, E01 imaging, and MD5/SHA-1 verification | Practical completed; portfolio files awaiting transfer |
+| [File Imaging and Hash Verification](./File-Imaging-and-Hash-Verification/README.md) | Sample-file copying with `dd` and hash comparison | Existing practical |
+| [File System Forensics](./File-System-Forensics/README.md) | File-system examination with The Sleuth Kit | Incomplete documentation |
+| [File Integrity Verification](./File-Integrity-Verification/README.md) | Demonstrating hash changes after file modification | Existing practical |
+| [Windows Registry Forensics](./Windows-Registry-Forensics/README.md) | Windows Registry examination | Planned |
+| [Browser Forensics](./Browser-Forensics/README.md) | Browser artefact examination | Planned |
+| [Network Forensics](./Network-Forensics/README.md) | Network traffic and artefact examination | Planned |
 
-## Reproducibility standard
+## Evidence and publication standards
 
-Each completed lab should record:
-
-1. **Environment:** operating system, tool name, and tool version.
-2. **Evidence:** source filename, file size, and SHA-256 hash.
-3. **Procedure:** commands in the order they were executed.
-4. **Results:** actual command output and interpretation.
-5. **Integrity:** hashes before and after any operation that could affect evidence.
-6. **Limitations:** what the exercise demonstrates and what it does not demonstrate.
-
-## Safety and evidence handling
-
-- Use only the supplied sample data or evidence you are authorized to examine.
-- Never run experiments on an original device or original evidence.
-- Keep an untouched source copy and perform exercises on a working copy.
-- Do not publish private, personal, or case-sensitive evidence.
-
-## Author
-
-Syed Ijaz Hussain  
-BS Cyber Security — Riphah International University, Lahore
+- Use authorized evidence or controlled practice datasets.
+- Preserve original evidence and work from verified copies.
+- Record actual tool versions, commands, timestamps, and results.
+- Do not invent findings or claim unperformed procedures.
+- Do not publish original forensic images, private reports, serial numbers, or personal data.
