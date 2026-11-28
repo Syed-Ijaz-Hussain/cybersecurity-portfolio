@@ -7,6 +7,7 @@ This section contains practical digital forensics projects and exercises. Each f
 | Project | Focus | Status |
 |---|---|---|
 | [USB Forensic Acquisition](./USB-Forensic-Acquisition/README.md) | Physical USB acquisition with FTK Imager, E01 imaging, and MD5/SHA-1 verification | Completed |
+| [Autopsy Forensics](./Autopsy-Forensics/README.md) | USB forensic image examination, file-system analysis, deleted files, and timeline reconstruction | In Progress |
 | [File Imaging and Hash Verification](./File-Imaging-and-Hash-Verification/README.md) | Sample-file copying with `dd` and hash comparison | Existing practical |
 | [File System Forensics](./File-System-Forensics/README.md) | File-system examination with The Sleuth Kit | Incomplete documentation |
 | [File Integrity Verification](./File-Integrity-Verification/README.md) | Demonstrating hash changes after file modification | Existing practical |
