@@ -1,6 +1,14 @@
-# Acquisition & Verification Screenshots
+# Acquisition & Verification Media
 
-This directory contains chronological screenshots documenting evidence identification, forensic image acquisition, and hash verification for Evidence ID **E-001**.
+This directory contains chronological screenshots and a full workflow screen recording documenting evidence identification, forensic image acquisition, and hash verification for Evidence ID **E-001**.
+
+---
+
+## Video Walkthrough
+
+A practical acquisition demonstration showing device selection, E01 image configuration, acquisition progress, and hash verification in Exterro FTK Imager:
+
+- **[Forensic Acquisition Walkthrough Video](./forensic-acquisition-walkthrough.mp4)** (`forensic-acquisition-walkthrough.mp4`, 4.81 MB)
 
 ---
 

@@ -102,7 +102,9 @@ FTK-Imager-Forensic-Imaging/
 │   └── acquisition-settings.md
 │
 ├── 03-Screenshots/
-│   └── README.md (10 workflow screenshots)
+│   ├── README.md (workflow media gallery)
+│   ├── forensic-acquisition-walkthrough.mp4 (video recording)
+│   └── [10 workflow screenshots]
 │
 ├── 04-Hash-Verification/
 │   └── hash-verification.md
